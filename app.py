@@ -44,6 +44,7 @@ def init_db():
         c.execute('''CREATE TABLE IF NOT EXISTS users
                      (id INTEGER PRIMARY KEY AUTOINCREMENT,
                       name TEXT,
+                      email TEXT,
                       emotion TEXT,
                       image_path TEXT)''')
         conn.commit()
